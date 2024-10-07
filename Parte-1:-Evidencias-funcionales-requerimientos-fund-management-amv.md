@@ -26,4 +26,22 @@ Resultado
 
 ![image](https://github.com/user-attachments/assets/a543ed71-1e46-45ce-a585-da929369ce29)
 
+Una vez creada la suscripción validamos en base de datos
+
+![image](https://github.com/user-attachments/assets/7c372084-101c-4f24-be8a-da3d13ded46a)
+
+Registro de transacción
+
+![image](https://github.com/user-attachments/assets/afa85fac-1121-4ce8-b3fa-d041990ee0ac)
+
+Suma monto inicial en el fondo
+
+![image](https://github.com/user-attachments/assets/3beeaa3e-68f0-41cf-812f-5b1d2c196f01)
+
+
+
+
+
+
+
 
