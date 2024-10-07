@@ -20,7 +20,7 @@ User
 
 Fund
 
-![image](https://github.com/user-attachments/assets/b7489a6a-669d-4c1e-a0a8-06823bdb3210)
+![image](https://github.com/user-attachments/assets/9538eba9-877d-4fad-8fff-3575e70867de)
 
 Resultado
 
@@ -37,11 +37,4 @@ Registro de transacción
 Suma monto inicial en el fondo
 
 ![image](https://github.com/user-attachments/assets/3beeaa3e-68f0-41cf-812f-5b1d2c196f01)
-
-
-
-
-
-
-
 
