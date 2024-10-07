@@ -5,7 +5,7 @@ El cliente debe poder suscribirse a un fondo (Apertura):
 Para poder inscribirse a un fondo consumimos el servicio createTransaction 
 Method: POST
 
-Url: http://localhost:8060/api/transaction/create
+Url: http://98.81.113.156:8089/api/transaction/create
 
 body:{
     "userId": "6701771a358f08cadb718c57", 
