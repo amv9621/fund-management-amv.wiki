@@ -1,4 +1,5 @@
 Escriba las consultas SQL correspondientes, para ello, tenga en cuenta la base de datos llamada “EL CLIENTE” la cual tiene las siguientes tablas (tenga en cuenta que se puede presentar el caso de que no todas las sucursales ofrecen los mismos productos).
+
 ![image](https://github.com/user-attachments/assets/d2a0068b-5f0a-4d1d-83ea-d9ef4c079dea)
 
 Obtener los nombres de los clientes los cuales tienen inscrito algún producto disponible sólo en las sucursales que visitan.
